@@ -51,6 +51,14 @@
 				}
 			}
 		},
+		"googleMapsUrl": {
+			"type": "text",
+			"pluginOptions": {
+				"i18n": {
+					"localized": false
+				}
+			}
+		},
 		"startTime": {
 			"type": "time",
 			"pluginOptions": {
