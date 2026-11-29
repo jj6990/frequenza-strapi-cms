@@ -1,0 +1,6 @@
+{
+  "extraKnownMarketplaces": {
+    "app-factory": { "source": { "source": "github", "repo": "jj6990/app-factory" } }
+  },
+  "enabledPlugins": { "product-standard@app-factory": true }
+}
